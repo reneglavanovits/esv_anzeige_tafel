@@ -2,12 +2,11 @@
 #include "digital_726pt7b.h"
 
 // ================= PANEL CONFIG =================
-constexpr uint8_t rgbPins[]  = {9, 7, 8, 12, 10, 11};
-constexpr uint8_t addrPins[] = {17, 18, 19, 20, 21};
-
-constexpr uint8_t clockPin = 14;
-constexpr uint8_t latchPin = 15;
-constexpr uint8_t oePin    = 16;
+constexpr uint8_t rgbPins[]  = {40, 42, 41, 37, 38, 39};
+constexpr uint8_t addrPins[] = {45, 36, 48, 35, 21};
+constexpr uint8_t clockPin = 2;
+constexpr uint8_t latchPin = 47;
+constexpr uint8_t oePin    = 14;
 
 constexpr uint16_t PANEL_WIDTH  = 128;
 constexpr uint16_t PANEL_HEIGHT = 32;
@@ -24,10 +23,10 @@ Adafruit_Protomatter matrix(
 );
 
 // ================= BUTTON PINS =================
-constexpr uint8_t BUTTON_HOME_INCREASE = 23; // A1
-constexpr uint8_t BUTTON_HOME_RESET    = 25; // A2
-constexpr uint8_t BUTTON_AWAY_INCREASE = 24; // A3
-constexpr uint8_t BUTTON_AWAY_RESET    = 26; // A4
+constexpr uint8_t BUTTON_HOME_INCREASE = 3; // A1
+constexpr uint8_t BUTTON_HOME_RESET    = 9; // A2
+constexpr uint8_t BUTTON_AWAY_INCREASE = 10; // A3
+constexpr uint8_t BUTTON_AWAY_RESET    = 11; // A4
 
 // =================================================
 // DEBOUNCED BUTTON
